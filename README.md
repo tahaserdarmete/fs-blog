@@ -35,5 +35,6 @@ A full-stack blog application where users can create, read, update, and delete b
 - Protected Routes — Certain pages require authentication
 - Responsive Design — Mobile-friendly UI built with Tailwind CSS
 
-## 📸 Screenshot
+
+## 📸 ScreenShot
 <img src="blog.gif" />
